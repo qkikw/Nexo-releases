@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/qkikw/Nexo-releases/releases/download/v1.0.0/NexoSetup-1.0.0-x64.exe",
-  "sha256": "556405fe82c3b515b1c15208e0c29e098bdb918a0ee05c464886d1f5645947e7",
-  "size": 139920290,
-  "notesUrl": "https://github.com/qkikw/Nexo-releases/releases/tag/v1.0.0"
+  "version": "1.0.1",
+  "url": "https://github.com/qkikw/Nexo-releases/releases/download/v1.0.1/NexoSetup-1.0.1-x64.exe",
+  "sha256": "74cee86ce3f95f932c2a7669357fcd84b6a88b02cb01f48ef10d13d907662d59",
+  "size": 139920522,
+  "notesUrl": "https://github.com/qkikw/Nexo-releases/releases/tag/v1.0.1"
 }
